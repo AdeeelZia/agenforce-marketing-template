@@ -33,7 +33,7 @@ export default function RootLayout({
         className={`${manrope.variable} ${inter.variable} antialiased bg-background text-foreground`}
       >
         <ThemeProvider
-          attribute="class"
+          // attribute="class"
           defaultTheme="system"
           enableSystem
           disableTransitionOnChange
